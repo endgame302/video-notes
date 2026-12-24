@@ -60,6 +60,8 @@ try:
 except ImportError:
     add("faster-whisper", False, "not installed (only for --audio)", required=False)
 
+add("Node.js", bool(shutil.which("node")), "found" if shutil.which("node") else "not installed (optional: browser checks and smaller pictures for the reader page)", required=False)
+
 # ---- command-line tools ----
 for tool in ("ffmpeg", "ffprobe"):
     path = shutil.which(tool)

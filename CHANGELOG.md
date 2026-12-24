@@ -9,6 +9,15 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- The reader page (`assets/reader/`, `scripts/page/`, `references/page.md`): a second kind of page for
+  notes with a web address of their own. The video plays inside the notes and can float, dock to any
+  side or fill the screen, with the transcript following beside it; every picture opens large with
+  zoom, a strip and a gallery; contents, progress rail and width are the reader's choice. Taken from two
+  finished pages, with the rules their readers' corrections led to.
+- `scripts/page/slides.py check` names chosen screenshots that were caught while fading in, are
+  blurred, or show the same thing twice.
+- `scripts/page/test_page.js` runs a reader's actions and the axe accessibility rules in Chromium,
+  WebKit and Firefox; `look.js` puts every screen on contact sheets and shows what a change altered.
 - Two benchmark test videos with a webcam overlay (#3): a 20-minute stretch of Nick Saraev's
   "Claude Code Marketing Full Course" (78 states) and Cole Medin's "Make the PERFECT Videos with
   Claude Code" (57 states). `frames.py` catches 97% and 95%, but the webcam stops the

@@ -25,6 +25,9 @@ skills/video-notes/                 the skill: this folder is what gets installe
   scripts/check_deps.py             checks the machine, prints install commands per OS
   references/frames.md              frames.py reference, read by the agent when needed
   assets/example-page/              page builder and template from the first run, to reuse
+  assets/reader/                    the reader page: builder, content files, player, styles
+  scripts/page/                     makes and checks a reader page (pictures, captions, browser tests)
+  references/page.md                how to build a reader page, read by the agent when needed
 .claude-plugin/                     Claude Code plugin and marketplace manifests
 .github/                            CI workflow, issue forms, pull request template
 bench/                              benchmark: hand labels, scorer, labelling tool (not installed)
