@@ -112,6 +112,11 @@ Rules for every visual:
 
 ## 6. Deliver it as an HTML page
 
+Two kinds of page. Choose by where it will live:
+
+- **It gets a web address of its own** (the user has a site or a repository with GitHub Pages, asks for one, or wants the video to play inside the notes): build the reader page. `references/page.md` has the steps, `assets/reader/` the page, `scripts/page/` the builder and the checks. The video plays inside the notes and follows the reader, with the transcript beside it.
+- **Everything else** (a single file, or a page viewer inside your app, which usually blocks YouTube's player): the page described here.
+
 - Its own typefaces, light and dark themes, colour-coded part banners with "watch from here" timestamp buttons, a sticky contents sidebar (a drop-down on phones), screenshots that enlarge on click, and claim tags shown as small labels.
 - Diagrams as inline SVG that adapt to dark mode. Images next to the page in an `img/` folder (or embedded, if the page must be a single file).
 - [QUIZ] Tick boxes remembered in the browser, with a progress count in the sidebar and header.
@@ -127,7 +132,7 @@ If you can start a sub-agent, use a fresh one for checks 1 and 6, given only wha
 2. Source check: every command and config matches the fetched docs, or the difference is shown and explained.
 3. Coverage audit: every transcript chunk maps to a section, every spoken number appears, every chapter has a timestamped section.
 4. Screenshot audit: every screenshot viewed at full size, matching its caption, annotations on the right spot.
-5. Visual check: each rendered diagram viewed once: nothing overlapping or cut off, colours match the key, each type fits its content.
+5. Visual check: each rendered diagram viewed once: nothing overlapping or cut off, colours match the key, each type fits its content. For a reader page also run `scripts/page/check_page.py` and `scripts/page/test_page.js`, and look at every screen (see `references/page.md`).
 6. [QUIZ] Independent quiz: from only the transcript, write 20 questions spread across the video; then answer them using only the notes. At least 95% correct. Fix any gap a missed question shows, and tell the user the score.
 
 Tell the user what passed, what failed and was fixed, and what you couldn't verify.

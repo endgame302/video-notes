@@ -28,3 +28,4 @@ A **sweep** finds what exists today for one part of the skill. A model's knowled
 | Similar video-to-notes tools | | | 2026-10-30 ([#24](https://github.com/endgame302/video-notes/issues/24)) |
 | Judge for note quality | Sonnet 5.5 | | never |
 | Download | yt-dlp | | never |
+| Reader page: pictures and browser checks | sharp (WebP), Playwright (Chromium, WebKit, Firefox), axe-core | lovell, microsoft, dequelabs | 2026-12-24, web search only: Impeccable (design review), a11ied (simulated screen reader), Modern Web Guidance and sharp-frames found; the GitHub channels weren't searched |

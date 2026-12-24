@@ -42,6 +42,9 @@ Then ask your agent: *"Make study notes for https://www.youtube.com/watch?v=…"
   before/after views only where the content has that shape.
 - **A cheat sheet** of every command, setting and URL, checked against the docs the video uses.
 - **An optional quiz**, and a check by a reader who sees only the notes.
+- **A page where the video plays inside the notes** ([reader page](skills/video-notes/references/page.md)),
+  for notes with a web address of their own: it floats, docks to any side or fills the screen, with
+  the transcript following beside it, and every picture opens large.
 - **Capture in the cloud**: [`cloud_frames.py`](#capture-on-kaggle) runs the heavy step on
   Kaggle's free GPU, hands-off.
 
@@ -126,6 +129,7 @@ findings: [docs/benchmark.md](docs/benchmark.md); OCR engines and GPUs:
 | --- | --- |
 | [docs/install.md](docs/install.md) | every install route, per-agent folders, tools per OS |
 | [skills/video-notes/references/frames.md](skills/video-notes/references/frames.md) | `frames.py` and `cloud_frames.py`: options, outputs, each stage, thresholds |
+| [skills/video-notes/references/page.md](skills/video-notes/references/page.md) | the reader page: steps, blocks, rules for controls, browser checks |
 | [docs/benchmark.md](docs/benchmark.md) | the test set, scoring, results, coverage gaps |
 | [docs/ocr-and-cloud.md](docs/ocr-and-cloud.md) | OCR engines, GPU speeds, Colab vs Kaggle |
 | [docs/troubleshooting.md](docs/troubleshooting.md) | error messages and fixes |

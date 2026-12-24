@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" class="pin" data-vid="{{VID}}" data-key="{{KEY}}" data-title="{{VTITLE}}" data-top="{{TOPNAME}}">
+<head>
+<meta charset="utf-8">
+<title>{{NAME}}</title>
+<meta name="description" content="{{ABOUT}}">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="{{ROBOTS}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{{FONT}}">
+<link rel="stylesheet" href="style.css">
+<script>try{const t=localStorage.getItem('{{KEY}}-toc');if(t==='off'||!t&&innerWidth<1100)document.documentElement.classList.remove('pin');else if(localStorage.getItem('{{KEY}}-side')==='right')document.documentElement.classList.add('right');const w=+localStorage.getItem('{{KEY}}-tocw');if(w)document.documentElement.style.setProperty('--tocw',w+'px')}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the notes</a>
+
+<nav id="toc" aria-label="Contents">
+  <div class="tochead"><a href="#top">{{NAME}}</a><button id="tochide" type="button">Hide</button></div>
+  <div class="toclist">{{NAV}}</div>
+  <details class="tocfoot" id="ly"><summary><i class="ic left" aria-hidden="true"></i>Page layout</summary>
+    <div class="seg cn" role="group" aria-label="When the contents show"><span>Contents</span><div><button type="button" data-when="shown">Shown</button><button type="button" data-when="hover">On hover</button><button type="button" data-when="hidden">Hidden</button></div></div>
+    <div class="seg sd" role="group" aria-label="Side of the contents"><div><button type="button" data-side="left">Left</button><button type="button" data-side="right">Right</button><button type="button" data-side="both">Both</button></div></div>
+    <div class="seg hv" role="group" aria-label="How they open when you point at the rail"><div><button type="button" data-how="over">On top</button><button type="button" data-how="room">Beside</button></div></div>
+    <p class="ln b">Contents on both sides need a wider window.</p><p class="ln m">Beside the notes needs a wider window.</p><p class="ln p">On a small screen the button at the top left opens the contents.</p>
+    <div class="seg" role="group" aria-label="Where the progress rail is"><span>Progress rail</span><div><button type="button" data-rail="none">None</button><button type="button" data-rail="left">Left</button><button type="button" data-rail="right">Right</button><button type="button" data-rail="both">Both</button></div></div>
+    <div class="nw"><label for="nw">Width of the notes</label><input id="nw" type="range" min="0" max="100" value="100"><p id="nn" hidden>This window has no width to spare.</p></div>
+    <div class="ky"><span>Keys</span><p>T contents, P pictures on or off, G gallery. For the video: K play or pause, J and L ten seconds back or on.</p><label for="keys"><input type="checkbox" id="keys" checked> <span>Use these keys</span></label></div>
+  </details>
+  <div class="grip" id="tocgrip" role="separator" aria-orientation="vertical" aria-label="Width of the contents" aria-controls="toc" aria-valuemin="220" aria-valuemax="460" aria-valuenow="264" tabindex="0"></div>
+</nav>
+<div class="edge" data-side="left" aria-hidden="true"></div>
+<div class="edge" data-side="right" aria-hidden="true"></div>
+<div class="rail" data-side="left" aria-hidden="true"></div>
+<div class="rail" data-side="right" aria-hidden="true"></div>
+<div class="wd" aria-hidden="true" title="Pull to change the width of the notes. Double-click: edge to edge"></div>
+<div class="wd r" aria-hidden="true" title="Pull to change the width of the notes. Double-click: edge to edge"></div>
+
+<div id="bar" role="region" aria-label="Page controls">
+  <button id="tocbtn" type="button" aria-controls="toc" aria-expanded="false"><i class="ic list" aria-hidden="true"></i><span>Contents</span></button>
+  <span id="where" aria-hidden="true"></span>
+  <button id="ret" type="button" hidden>Back<span class="lg">&nbsp;to where you were</span></button>
+  <button id="picbtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="pv"><i class="ic pic" aria-hidden="true"></i><span>Pictures</span></button>
+  <a class="play" href="{{YT}}" data-t="0" target="_blank" rel="noopener">Play<span class="lg">&nbsp;video</span></a>
+  <button id="now" type="button" hidden aria-label="Play or pause"></button>
+  <button id="laybtn" type="button" aria-haspopup="dialog" aria-expanded="false" hidden><i class="ic page" aria-hidden="true"></i><span>Video layout</span></button>
+</div>
+
+<main id="main">
+<div id="top" class="intro">
+  <div class="cover">
+  <header>
+    <p class="src">Notes on a video by <a href="{{CHANNELURL}}" target="_blank" rel="noopener">{{CHANNEL}}</a>, {{DATE}}, {{LENGTH}}</p>
+    <h1>{{H1}}</h1>
+    <p class="lead">{{LEAD}}</p>
+    <p class="start"><a class="btn" href="#overview">{{START}}</a> <button id="seeall" class="btn alt" type="button">See all the pictures</button></p>
+  </header>
+  {{HERO}}
+  </div>
+  <div class="watch">
+    <div id="slot" class="vid"><a class="poster" href="{{YT}}" data-t="0" target="_blank" rel="noopener" aria-label="Play the video"><img src="img/poster.webp" width="1280" height="720" alt="" fetchpriority="high"><span class="big" aria-hidden="true"></span></a></div>
+    {{STRIP}}
+  </div>
+  <p class="note">Press a picture to see it large. The time beside it plays the video from that moment, and the video follows you as you read.</p>
+</div>
+
+<section id="overview" class="ref">
+  <header><h2>{{OVERTITLE}}</h2></header>
+  <div class="in">{{OVER}}
+  <p>{{OVERNOTE}}</p>
+  <p class="note">{{MARK}} Times open the video at that moment.</p></div>
+</section>
+
+{{MAIN}}
+
+<div class="back">
+<header class="look"><h2>Look it up</h2><p>{{BACKNOTE}}</p></header>
+
+{{REF}}
+</div>
+
+<footer>{{FOOT}}</footer>
+</main>
+
+<div id="dock" class="m-page" role="region" aria-label="Video player" hidden>
+  <div class="dkbar"><button id="dkplay" type="button" aria-label="Play or pause"></button><span id="dkt">Video</span><button id="dktrb" class="ib" type="button" title="Transcript on or off" aria-label="Transcript by the video" aria-pressed="false"><i class="ic lines" aria-hidden="true"></i><span class="w">Transcript</span></button><button id="dklay" class="ib" type="button" title="Video layout" aria-label="Video layout" aria-haspopup="dialog"><i class="ic float" aria-hidden="true"></i><span class="w">Layout</span></button><button id="dkback" class="ib" type="button" title="To its place at the top of the page" aria-label="To its place at the top of the page"><i class="ic page" aria-hidden="true"></i><span class="w">To its place</span></button><button id="dkx" class="ib x" type="button" title="Pause and close" aria-label="Pause and close"></button></div>
+  <div id="stage"></div>
+  <div id="dktr" tabindex="0" role="region" aria-label="Transcript beside the video" hidden></div>
+  <p id="plm" role="status" hidden><span id="plmt"></span> <button id="plr" type="button">Try again</button> <a id="plo" href="{{YT}}" target="_blank" rel="noopener">Open on YouTube</a></p>
+  <i id="trs" role="separator" tabindex="0" aria-label="Resize the transcript" title="Pull to resize the transcript. Double-click: back to normal" hidden></i>
+  <i class="rs tl"></i><i class="rs tr"></i><i class="rs bl"></i><i class="rs br"></i>
+  <i id="dkrs" role="separator" tabindex="0" aria-label="Resize the video"></i>
+</div>
+<div id="zone" hidden></div>
+<div id="lay" role="dialog" aria-label="Video layout" hidden></div>
+
+<div id="pv" role="dialog" aria-label="Pictures" hidden></div>
+
+<a id="hp" class="t" href="{{YT}}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" hidden></a>
+
+<dialog id="lb" aria-label="Pictures" tabindex="-1">
+  <div class="lbh"><p id="lbk" role="status"></p>
+    <div class="zm" role="group" aria-label="Zoom"><button id="zo" type="button" aria-label="Zoom out">−</button><input id="zr" type="range" min="0" max="100" value="0" aria-label="Zoom"><button id="zv" type="button" title="Fit the window">Fit</button><button id="zi" type="button" aria-label="Zoom in">+</button></div>
+    <button id="lbg" type="button">Gallery</button><button id="lbx" type="button">Close</button></div>
+  <div id="lbs"><img id="lbi" alt="" draggable="false"></div>
+  <div id="film" aria-hidden="true"><div id="trk"></div></div>
+  <div id="sbar" role="slider" tabindex="0" aria-label="Move through the pictures" aria-valuemin="1" aria-valuenow="1"></div>
+  <div id="wall"></div>
+  <div class="lbb"><p id="lbc"></p><a id="lbt" class="t" href="{{YT}}" target="_blank" rel="noopener"></a><button id="lbp" type="button">Previous</button><button id="lbn" type="button">Next</button></div>
+</dialog>
+<script src="page.js"></script>
+</body>
+</html>
